@@ -29,7 +29,7 @@ header {
     height:100px;
     margin-bottom: 20px;
     margin-right: 20px;
-    background-color: #fff;
+    background-color: #e0f2f8;
     box-shadow:0 0 2px #444;
     justify-content: end;
     align-items: center;
@@ -62,10 +62,18 @@ header {
 .op {
     background-color: #fdce4e;
 }
+.op:hover {
+    background-color: #ffe291;
+}
+.op.active {
+    background-color: #ffbb00;
+    border:1px solid #2c2c2c;
+}
 button:hover {
     background-color: #e0dfdf;
 }
 button:active {
     position: relative;
     bottom: -2px;
+    border:1px solid #2c2c2c;
 }
